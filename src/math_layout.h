@@ -5,6 +5,7 @@
 #include <hb-ft.h>
 #include "hb_ft_compat.h"
 #include <hb-ot.h>
+#include "hb_ot_math_compat.h"
 #include <ft2build.h>
 #include FT_FREETYPE_H
 #include <vector>
