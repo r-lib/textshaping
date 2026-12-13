@@ -2,6 +2,13 @@
 
 #include <hb-ft.h>
 
+// HB_OT_MATH_GLYPH_PART_FLAG_EXTENDER was called
+// HB_MATH_GLYPH_PART_FLAG_EXTENDER before harfbuzz 2.6.0; older headers
+// (e.g. RHEL/Rocky Linux 8's harfbuzz 1.7.5) only have the old name.
+#if !HB_VERSION_ATLEAST(2, 6, 0)
+#define HB_OT_MATH_GLYPH_PART_FLAG_EXTENDER HB_MATH_GLYPH_PART_FLAG_EXTENDER
+#endif
+
 // hb_ft_font_create_referenced() should always be available when harfbuzz is
 // built with FreeType support, but some systems ship a libharfbuzz without it
 // or with headers that don't match the library. configure link-tests the

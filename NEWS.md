@@ -1,5 +1,9 @@
 # textshaping (development version)
 
+* Fixed installation against harfbuzz < 2.6.0 (e.g. harfbuzz 1.7.5 on
+  RHEL/Rocky Linux 8), where the build failed because
+  `HB_OT_MATH_GLYPH_PART_FLAG_EXTENDER` was not yet defined (#85)
+
 # textshaping 1.1.0
 
 * Vertical text shaping is now supported through the `direction` argument of

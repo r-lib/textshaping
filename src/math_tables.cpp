@@ -1,6 +1,7 @@
 #include <cpp11.hpp>
 #include <hb.h>
 #include <hb-ot.h>
+#include "hb_ft_compat.h"
 #include <systemfonts.h>
 #include <systemfonts-ft.h>
 #include <vector>
